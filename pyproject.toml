@@ -2,6 +2,7 @@
 name = "gemini-acp-subagent"
 version = "0.2.0"
 description = "Thin FastMCP server (google-genai SDK fast path + warm gemini --acp broker) for saving parent agent tokens"
+license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
 dependencies = [
     "mcp>=1.9.0",
